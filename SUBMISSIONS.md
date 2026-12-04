@@ -12,3 +12,4 @@ already in the README do not need a line here.
 
 ## Leads
 
+- Sorry We're Closed — https://sorrywereclosed.xyz — https://github.com/ClosedRH/sorry-were-closed — A memecoin whose Uniswap v4 hook lets it trade for one random hour per opening, with the next opening drawn on-chain.
