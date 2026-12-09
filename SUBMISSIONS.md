@@ -12,3 +12,4 @@ already in the README do not need a line here.
 
 ## Leads
 
+- On Curb — https://oncurb.fun — https://robinhoodchain.blockscout.com/address/0xe08C3057A1402c7dc18972264811A192B8F7eACc?tab=contract — A memecoin launchpad where every coin trades in its own Uniswap v4 pool on market hours set at launch, with an opening bell and a capped opening fee.
