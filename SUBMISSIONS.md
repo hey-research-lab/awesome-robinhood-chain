@@ -11,4 +11,4 @@ listing: the project appears in the README once HEY verifies it from public evid
 already in the README do not need a line here.
 
 ## Leads
-
+- Holosol — https://holosol.xyz — https://github.com/staccDOTsol/holosol-iaas — Pay-per-call Robinhood Chain JSON-RPC gateway (https://holosol.xyz/evm/robinhood, chainId 4663) over x402 v2 with no API keys
