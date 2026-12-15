@@ -12,3 +12,4 @@ already in the README do not need a line here.
 
 ## Leads
 
+- HelmSwap — https://helmswap.com — https://github.com/gambrelcolby63/helmswap-sdk — HelmSwap supports ETH and USDG swaps on Robinhood Chain, plus 8 other chains. You sign every swap in your own wallet.
