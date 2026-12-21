@@ -19,3 +19,4 @@ already in the README do not need a line here.
 - Bitpont — https://www.bitpont.com/ — https://github.com/bitpont/bitpont — Provides an API for ETH to USDG swap quotes on Robinhood Chain.
 - Mellora — https://mellora.org — https://github.com/MelloraLP/mellora — non-custodial Uniswap v3/v4 liquidity terminal for Robinhood Chain: live pools and trades, tokenized stocks, liquidity depth, positions, grids and swaps signed in your own wallet
 - goton — https://goton.fun — https://github.com/Goton-Labs/launchpad — A token launchpad on Robinhood Chain where bonding curves graduate at 4.2 ETH into Uniswap v4 pools with permanently locked liquidity.
+- HelmSwap — https://helmswap.com — https://robinhoodchain.blockscout.com/address/0xA93991fb66f3847Beab3B5e79B5da4F5c2184e52 — HelmSwap supports ETH and USDG swaps on Robinhood Chain.
