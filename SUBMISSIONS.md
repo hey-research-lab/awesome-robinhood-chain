@@ -12,4 +12,11 @@ already in the README do not need a line here.
 
 ## Leads
 
-- HelmSwap — https://helmswap.com — https://github.com/gambrelcolby63/helmswap-sdk — HelmSwap supports ETH and USDG swaps on Robinhood Chain, plus 8 other chains. You sign every swap in your own wallet.
+- BlockVectra MCP — https://docs.blockvectra.com/en/guides/mcp-server/ — https://github.com/blockvectra/mcp — MCP access to Robinhood Chain and other EVM JSON-RPC, indexed-data queries, and documentation for AI agents.
+- Virtuallock — https://virtuallock.io — https://robinhoodchain.blockscout.com/address/0x15B9B92F59C0ecFfBE4F200E35D13cEEF1bCbaE4 — token locks, vesting and airdrops on Robinhood Chain, with a public page for every lock (no public repo yet; contracts are linked from https://virtuallock.io/developers).
+- Sorry We're Closed — https://sorrywereclosed.xyz — https://github.com/ClosedRH/sorry-were-closed — A memecoin whose Uniswap v4 hook lets it trade for one random hour per opening, with the next opening drawn on-chain.
+- Holosol — https://holosol.xyz — https://github.com/staccDOTsol/holosol-iaas — Pay-per-call Robinhood Chain JSON-RPC gateway (https://holosol.xyz/evm/robinhood, chainId 4663) over x402 v2 with no API keys
+- Bitpont — https://www.bitpont.com/ — https://github.com/bitpont/bitpont — Provides an API for ETH to USDG swap quotes on Robinhood Chain.
+- Mellora — https://mellora.org — https://github.com/MelloraLP/mellora — non-custodial Uniswap v3/v4 liquidity terminal for Robinhood Chain: live pools and trades, tokenized stocks, liquidity depth, positions, grids and swaps signed in your own wallet
+- goton — https://goton.fun — https://github.com/Goton-Labs/launchpad — A token launchpad on Robinhood Chain where bonding curves graduate at 4.2 ETH into Uniswap v4 pools with permanently locked liquidity.
+- HelmSwap — https://helmswap.com — https://robinhoodchain.blockscout.com/address/0xA93991fb66f3847Beab3B5e79B5da4F5c2184e52 — HelmSwap supports ETH and USDG swaps on Robinhood Chain.
