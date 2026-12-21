@@ -18,3 +18,4 @@ already in the README do not need a line here.
 - Holosol — https://holosol.xyz — https://github.com/staccDOTsol/holosol-iaas — Pay-per-call Robinhood Chain JSON-RPC gateway (https://holosol.xyz/evm/robinhood, chainId 4663) over x402 v2 with no API keys
 - Bitpont — https://www.bitpont.com/ — https://github.com/bitpont/bitpont — Provides an API for ETH to USDG swap quotes on Robinhood Chain.
 - Mellora — https://mellora.org — https://github.com/MelloraLP/mellora — non-custodial Uniswap v3/v4 liquidity terminal for Robinhood Chain: live pools and trades, tokenized stocks, liquidity depth, positions, grids and swaps signed in your own wallet
+- goton — https://goton.fun — https://github.com/Goton-Labs/launchpad — A token launchpad on Robinhood Chain where bonding curves graduate at 4.2 ETH into Uniswap v4 pools with permanently locked liquidity.
