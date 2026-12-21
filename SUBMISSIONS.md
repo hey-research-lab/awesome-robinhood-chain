@@ -13,3 +13,4 @@ already in the README do not need a line here.
 ## Leads
 
 - BlockVectra MCP — https://docs.blockvectra.com/en/guides/mcp-server/ — https://github.com/blockvectra/mcp — MCP access to Robinhood Chain and other EVM JSON-RPC, indexed-data queries, and documentation for AI agents.
+- Virtuallock — https://virtuallock.io — https://robinhoodchain.blockscout.com/address/0x15B9B92F59C0ecFfBE4F200E35D13cEEF1bCbaE4 — token locks, vesting and airdrops on Robinhood Chain, with a public page for every lock (no public repo yet; contracts are linked from https://virtuallock.io/developers).
