@@ -17,3 +17,4 @@ already in the README do not need a line here.
 - Sorry We're Closed — https://sorrywereclosed.xyz — https://github.com/ClosedRH/sorry-were-closed — A memecoin whose Uniswap v4 hook lets it trade for one random hour per opening, with the next opening drawn on-chain.
 - Holosol — https://holosol.xyz — https://github.com/staccDOTsol/holosol-iaas — Pay-per-call Robinhood Chain JSON-RPC gateway (https://holosol.xyz/evm/robinhood, chainId 4663) over x402 v2 with no API keys
 - Bitpont — https://www.bitpont.com/ — https://github.com/bitpont/bitpont — Provides an API for ETH to USDG swap quotes on Robinhood Chain.
+- Mellora — https://mellora.org — https://github.com/MelloraLP/mellora — non-custodial Uniswap v3/v4 liquidity terminal for Robinhood Chain: live pools and trades, tokenized stocks, liquidity depth, positions, grids and swaps signed in your own wallet
