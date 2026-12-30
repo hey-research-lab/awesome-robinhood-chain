@@ -21,3 +21,4 @@ already in the README do not need a line here.
 - goton — https://goton.fun — https://github.com/Goton-Labs/launchpad — A token launchpad on Robinhood Chain where bonding curves graduate at 4.2 ETH into Uniswap v4 pools with permanently locked liquidity.
 - HelmSwap — https://helmswap.com — https://robinhoodchain.blockscout.com/address/0xA93991fb66f3847Beab3B5e79B5da4F5c2184e52 — HelmSwap supports ETH and USDG swaps on Robinhood Chain.
 - Lucrios — https://lucrios.finance — https://github.com/lucrios-finance/sdk — market data API and token safety checks for Robinhood Chain, and trading agents that run on them.
+- AVADAQ — https://avadaq.com — https://robinhoodchain.blockscout.com/address/0x2Cca4045d04554D4b6F9771E6BADE402F05205f4 — Token launchpad, swap terminal and quantum-resistant wallet on Robinhood Chain, plus free browser games.
